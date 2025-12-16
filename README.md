@@ -1,5 +1,4 @@
 # Personal Portfolio Website
-# Personal Portfolio Website
 
 ## Описание
 Учебный проект для изучения Git и GitHub.
