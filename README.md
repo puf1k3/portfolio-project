@@ -18,7 +18,4 @@
 - Ветвлением
 
 ## Автор
-Portfolio Developer (dev@portfolio.local)
-
-## Student
-puf1k3
+puf1k3 (author@mail.mail.com)
